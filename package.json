@@ -1,0 +1,23 @@
+{
+  "name": "subscriptions-controller",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/server.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "node --env-file .env dist/server.js",
+    "dev": "npx tsx watch --env-file .env src/server.ts",
+    "build": "npx tsup"
+  },
+  "dependencies": {
+    "fastify": "5.6.1",
+    "mongoose": "8.19.2",
+    "zod": "4.1.12"
+  },
+  "devDependencies": {
+    "@types/node": "24.9.1",
+    "tsup": "8.5.0",
+    "tsx": "4.20.6",
+    "typescript": "5.9.3"
+  }
+}
